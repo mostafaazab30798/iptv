@@ -5,10 +5,10 @@
     "team_away": "وادي دجلة",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2020/12/17/TalaeaElgaish2020_12_17_17_56.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2019/2/18/WadiDegla2019_2_18_10_17.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "1",
     "time": "17:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport MAX"
   },
   {
@@ -17,10 +17,10 @@
     "team_away": "الجونة",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/31/AhlyBank2018_7_31_17_33.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Elgouna2018_7_24_13_34.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "0",
     "time": "17:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport PLUS"
   },
   {
@@ -29,10 +29,10 @@
     "team_away": "نادي الشرقية إنبي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Alittihad2018_7_24_13_30.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/5/enppi - sharkia12026_8_5_15_41.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "2",
+    "score_away": "2",
     "time": "20:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport"
   },
   {
@@ -41,10 +41,10 @@
     "team_away": "المقاولون العرب",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2020/12/17/cliopatraFC2020_12_17_18_1.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Almokawloon2018_7_24_13_31.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "20:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport MAX"
   },
   {
@@ -53,10 +53,10 @@
     "team_away": "فينورد",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/24/Viking_FK2026_8_24_17_50.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2021/7/15/Feyenoord2021_7_15_9_27.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "2",
     "time": "19:45",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 5"
   },
   {
@@ -65,10 +65,10 @@
     "team_away": "صباح إف كيه",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/Villareal2018_7_29_14_53.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/9/9/88882026_9_9_16_53.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "4",
+    "score_away": "2",
     "time": "19:45",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 4"
   },
   {
@@ -77,10 +77,10 @@
     "team_away": "جالاتا سراي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/8/12/AEKAthens2018_8_12_13_5.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/9/10/Galatasaray2018_9_10_13_8.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "3",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 7"
   },
   {
@@ -89,11 +89,11 @@
     "team_away": "مانشستر سيتي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/Barcelona2018_7_29_14_44.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/ManchesterCity2018_7_29_15_27.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "2",
+    "score_away": "1",
     "time": "22:00",
-    "status": "لم تبدأ",
-    "channel": "beIN SPORTS 6"
+    "status": "انتهت",
+    "channel": "beIN SPORTS 1"
   },
   {
     "league": "دوري أبطال أوروبا",
@@ -101,10 +101,10 @@
     "team_away": "سلافيا براج",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/BayernMunchen2018_7_29_16_3.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/8/12/SlaviaPraha2018_8_12_13_7.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "5",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 5"
   },
   {
@@ -113,10 +113,10 @@
     "team_away": "لايبزيج",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/ManchesterUnited2018_7_29_15_29.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/Leipzig2018_7_29_16_8.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "1",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 4"
   },
   {
@@ -125,10 +125,10 @@
     "team_away": "كلوب بروج",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/8/25/Napoli12024_8_25_20_48.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/10/24/ClubBrugge2018_10_24_12_5.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "2",
+    "score_away": "1",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 8"
   },
   {
@@ -137,10 +137,10 @@
     "team_away": "سبورتنج لشبونة",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/ASRoma2018_7_29_15_7.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2020/8/5/Sporting-CP-Lisbon12020_8_5_16_42.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 6"
   },
   {
@@ -149,10 +149,10 @@
     "team_away": "باريس سان جيرمان",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/9/10/AstonVilla2018_9_10_12_22.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/29/PSG2018_7_29_17_12.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "1",
     "time": "22:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 2"
   },
   {
@@ -161,10 +161,10 @@
     "team_away": "النصر",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/25/Gharrafa2018_7_25_16_2.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/5/19/xdDArNPC_400x4002025_5_19_22_38.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "3",
     "time": "18:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 3"
   },
   {
@@ -173,10 +173,10 @@
     "team_away": "شباب الأهلي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/8/20/al-ahli-logo-png22025_8_20_16_10.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/26/ShababAlAhliDubai2018_7_26_11_51.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "4",
+    "score_away": "0",
     "time": "20:15",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "beIN SPORTS 3"
   }
 ]
