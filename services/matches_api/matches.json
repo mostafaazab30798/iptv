@@ -53,10 +53,10 @@
     "team_away": "السنغال",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/11/12/spain_square_icon_640 (2)2026_11_12_17_1.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/3/23/senegal_square_icon_6402025_3_23_15_41.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "15:00",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "الكأس 2"
   },
   {
@@ -69,7 +69,7 @@
     "score_away": "-",
     "time": "17:00",
     "status": "لم تبدأ",
-    "channel": "Not Available"
+    "channel": "الكأس 1"
   },
   {
     "league": "دوري القسم الثاني-أ",
@@ -77,10 +77,10 @@
     "team_away": "مالية كفر الزيات",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/8/1/Elnasr2018_8_1_16_20.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/8/6/Screenshot 2025-08-06 171737_Easy-Resize.com2025_8_6_17_19.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "Not Available"
   },
   {
@@ -89,10 +89,10 @@
     "team_away": "تيم اف سي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/AlentagAlharby2018_7_24_13_33.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/12/28/team-fc2024_12_28_15_23.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "Not Available"
   },
   {
@@ -101,10 +101,10 @@
     "team_away": "الترسانة",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2022/11/5/harras-el-hodoud12022_11_5_0_8.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/10/9/Tersana2018_10_9_12_23.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "ON Sport"
   },
   {
@@ -113,10 +113,10 @@
     "team_away": "فاركو",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2016/3/30/22016_3_30_19_49.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2021/10/26/Pharco2021_10_26_8_28.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "Not Available"
   },
   {
@@ -125,10 +125,10 @@
     "team_away": "بروكسي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/12/delta club12026_8_12_19_21.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2023/5/4/42023_5_4_17_47.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "1",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "Not Available"
   },
   {
@@ -569,11 +569,11 @@
     "team_away": "الرياض",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/2/429662615_419286860612195_8035419170743120015_n2026_8_2_18_22.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/2/xOyjlucX_400x4002026_8_2_18_28.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
-    "channel": "Not Available"
+    "status": "الشوط الثاني",
+    "channel": "ثمانية 2"
   },
   {
     "league": "الدوري السعودي",
@@ -585,7 +585,7 @@
     "score_away": "-",
     "time": "16:45",
     "status": "لم تبدأ",
-    "channel": "Not Available"
+    "channel": "ثمانية 1"
   },
   {
     "league": "الدوري السعودي",
@@ -597,7 +597,7 @@
     "score_away": "-",
     "time": "19:30",
     "status": "لم تبدأ",
-    "channel": "Not Available"
+    "channel": "ثمانية 1"
   },
   {
     "league": "الدوري التونسي",
@@ -605,10 +605,10 @@
     "team_away": "الصفاقســــي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/teamlogo/MustaqbalAlQasrayn6-10-2010-21-21-40.png",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/25/Sfaxien2018_7_25_15_27.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "1",
     "time": "15:00",
-    "status": "لم تبدأ",
+    "status": "الشوط الأول",
     "channel": "Not Available"
   }
 ]
