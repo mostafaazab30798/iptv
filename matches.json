@@ -5,10 +5,10 @@
     "team_away": "أبو قير للاسمدة",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Elgouna2018_7_24_13_34.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/10/9/AboKeer2018_10_9_12_13.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "1",
     "time": "17:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport"
   },
   {
@@ -17,10 +17,10 @@
     "team_away": "الاتحاد السكندري",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/10/9/AlQanah2018_10_9_12_34.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Alittihad2018_7_24_13_30.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "1",
     "time": "20:00",
-    "status": "لم تبدأ",
+    "status": "استراحة",
     "channel": "ON Sport"
   },
   {
@@ -29,10 +29,10 @@
     "team_away": "سيراميكا كليوباترا",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2019/2/18/WadiDegla2019_2_18_10_17.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2020/12/17/cliopatraFC2020_12_17_18_1.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "20:00",
-    "status": "لم تبدأ",
+    "status": "الشوط الأول",
     "channel": "ON Sport MAX"
   },
   {
@@ -41,10 +41,10 @@
     "team_away": "زراعات بنك كارت",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/12/9/Brasil Volei Clube12026_12_9_17_30.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/12/9/ZİRAAT BANKKART2026_12_9_17_49.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "3",
     "time": "17:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "Not Available"
   },
   {
@@ -53,10 +53,10 @@
     "team_away": "الأهلي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/12/9/Bhayangkara12026_12_9_17_7.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2019/3/31/ahly12019_3_31_19_3.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "2",
     "time": "18:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport PLUS"
   },
   {
@@ -65,10 +65,10 @@
     "team_away": "فولاد سيرچان",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/12/9/Warta Zawiercie SA12026_12_9_17_39.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/12/3/Foolad-Sirjan12024_12_3_0_8.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "0",
     "time": "20:30",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "Not Available"
   },
   {
@@ -137,10 +137,10 @@
     "team_away": "القادسية",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/2/dowVFoYC_400x4002026_8_2_18_30.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/8/23/Al_Qadsiah12024_8_23_16_52.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "1",
+    "score_away": "6",
     "time": "16:50",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ثمانية 2"
   },
   {
@@ -149,10 +149,10 @@
     "team_away": "الاتفـــــاق",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/8/20/al-ahli-logo-png22025_8_20_16_10.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/25/Ettifaq2018_7_25_17_9.jpg",
-    "score_home": "-",
-    "score_away": "-",
-    "time": "19:30",
-    "status": "لم تبدأ",
+    "score_home": "3",
+    "score_away": "1",
+    "time": "19:00",
+    "status": "الشوط الثاني",
     "channel": "ثمانية 1"
   }
 ]
