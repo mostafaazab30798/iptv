@@ -5,10 +5,10 @@
     "team_away": "فولاد سيرچان",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/12/9/ZİRAAT BANKKART2026_12_9_17_49.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/12/3/Foolad-Sirjan12024_12_3_0_8.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "3",
     "time": "17:00",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport"
   },
   {
@@ -17,10 +17,10 @@
     "team_away": "سادا كروزيرو فولي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2019/3/31/ahly12019_3_31_19_3.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/12/3/Sada-Cruzeiro12024_12_3_0_25.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "2",
+    "score_away": "1",
     "time": "18:00",
-    "status": "لم تبدأ",
+    "status": "مباشر",
     "channel": "ON Sport MAX"
   },
   {
@@ -65,10 +65,10 @@
     "team_away": "لافيينا أف سي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/Eldakhleya2018_7_24_13_32.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2021/9/7/LaVienaFC2021_9_7_13_43.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "2",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "Not Available"
   },
   {
@@ -77,10 +77,10 @@
     "team_away": "طنطا‏",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2021/10/26/Pharco2021_10_26_8_28.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/31/Tanta2018_7_31_16_51.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport"
   },
   {
@@ -89,10 +89,10 @@
     "team_away": "ديروط",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/8/10/kahraba2025_8_10_16_41.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2016/3/30/22016_3_30_19_49.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "3",
+    "score_away": "0",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "Not Available"
   },
   {
@@ -101,10 +101,10 @@
     "team_away": "الانتاج الحربي",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2025/8/6/Screenshot 2025-08-06 171737_Easy-Resize.com2025_8_6_17_19.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2018/7/24/AlentagAlharby2018_7_24_13_33.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "2",
     "time": "14:30",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ON Sport MAX"
   },
   {
@@ -341,10 +341,10 @@
     "team_away": "الاتحاد",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/2/xOyjlucX_400x4002026_8_2_18_28.webp",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2021/9/7/Ittihad2021_9_7_16_53.jpg",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "2",
     "time": "16:45",
-    "status": "لم تبدأ",
+    "status": "انتهت",
     "channel": "ثمانية 2"
   },
   {
@@ -353,10 +353,10 @@
     "team_away": "أبها",
     "logo_home": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2024/8/13/11142024_8_13_20_18.jpg",
     "logo_away": "https://mediayk.gemini.media/img/yallakora/iosteams/120/2026/8/2/429662615_419286860612195_8035419170743120015_n2026_8_2_18_22.webp",
-    "score_home": "-",
-    "score_away": "-",
+    "score_home": "0",
+    "score_away": "0",
     "time": "18:00",
-    "status": "لم تبدأ",
+    "status": "الشوط الثاني",
     "channel": "ثمانية 1"
   }
 ]
